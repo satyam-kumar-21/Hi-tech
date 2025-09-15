@@ -7,18 +7,7 @@ import vandna from "../../../src/Image/about/Vandna.jpg";
 
 const MyTeams = () => {
   const teamData = [
-    {
-      name: "Pankaj Kumar",
-      role: "Co-Founder",
-      bio: "Leading the strategic direction of Hi-tech Junction as Co-Founder, driving innovation and overseeing business operations to achieve growth and success.",
-      image: pankaj,
-      social: {
-        linkedin: "https://www.linkedin.com/in/pankaj-kumar/",
-        facebook: "https://www.facebook.com/pankajkumar",
-        instagram: "https://www.instagram.com/pankaj_kumar_/",
-        twitter: "https://www.twitter.com/pankaj_kumar",
-      },
-    },
+    
     {
       name: "Sandip Kr. Pandey",
       role: "Product Designer",
@@ -29,6 +18,19 @@ const MyTeams = () => {
         facebook: "https://www.facebook.com/sandipkrpandey",
         instagram: "https://www.instagram.com/sandip_kr_pandey/",
         twitter: "https://www.twitter.com/sandipkrpandey",
+      },
+    },
+
+    {
+      name: "Pankaj Yadav",
+      role: "Web dev experts",
+      bio: "Leading high-performance web development at Hi-Tech Junction with a passion for clean code, scalable systems, and next-gen tech stacks.",
+      image: pankaj,
+      social: {
+        linkedin: "https://www.linkedin.com/in/pankaj-kumar/",
+        facebook: "https://www.facebook.com/pankajkumar",
+        instagram: "https://www.instagram.com/pankaj_kumar_/",
+        twitter: "https://www.twitter.com/pankaj_kumar",
       },
     },
     {

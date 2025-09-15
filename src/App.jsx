@@ -11,6 +11,8 @@ import Career from './components/Career/Career';
 import ContactUs from './components/Contact/ContactUs';
 import ScrollTop from './ScrollTop';
 
+// import AboutUs1 from './components/About/AboutUs1';
+
 function App() {
   return (
     <Router> 
@@ -21,6 +23,8 @@ function App() {
       <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/about-us" element={<AboutUs />} />
+      
+      {/* <Route path="/about-us" element={<AboutUs1 />} /> */}
       <Route path="/our-services" element={<Services />} />
       <Route path="/blog" element={<Blog />} />
       <Route path="/how-it-works" element={<HowWorks />} />
